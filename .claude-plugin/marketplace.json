@@ -1,0 +1,12 @@
+{
+  "name": "hinglish-wingman",
+  "owner": { "name": "Hinglish Wingman contributors" },
+  "description": "Hinglish dating assistant for Claude Code",
+  "plugins": [
+    {
+      "name": "wingman",
+      "source": "./",
+      "description": "Real-sounding Hinglish openers and replies for Hinge, from text you type."
+    }
+  ]
+}

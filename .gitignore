@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Personal data belongs in ~/.hinglish-wingman, never here
+.hinglish-wingman/
+profile.md
+likes.json
+.claude/

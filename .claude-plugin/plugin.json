@@ -1,0 +1,8 @@
+{
+  "name": "wingman",
+  "version": "0.1.0",
+  "description": "Real-sounding Hinglish openers and replies for Hinge, from text you type. No login, no automation, honest match tracking.",
+  "author": { "name": "Hinglish Wingman contributors" },
+  "license": "MIT",
+  "keywords": ["dating", "hinge", "hinglish", "openers"]
+}
